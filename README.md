@@ -1,5 +1,7 @@
 ## AI Customer Support Bot
 
+DEMO VIDEO LINK : https://drive.google.com/file/d/1pbN_L9PkQC6wnpr85FZsW1Ctz2_u78mr/view?usp=sharing
+
 Backend: TypeScript + Express + SQLite (better-sqlite3) with FAQ retrieval and LLM responses. Minimal static chat frontend.
 
 ### Features
