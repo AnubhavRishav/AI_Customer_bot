@@ -1,0 +1,25 @@
+{
+  "faqs": [
+    {
+      "question": "What are your support hours?",
+      "answer": "Our support team is available 24/7 via chat and email.",
+      "tags": "support,hours"
+    },
+    {
+      "question": "How do I reset my password?",
+      "answer": "Click 'Forgot password' on the sign-in page and follow the email link.",
+      "tags": "account,password"
+    },
+    {
+      "question": "What is your refund policy?",
+      "answer": "We offer a 30-day money-back guarantee. Contact support with your order ID.",
+      "tags": "billing,refund"
+    },
+    {
+      "question": "Do you offer enterprise plans?",
+      "answer": "Yes, contact sales for custom pricing and SLAs.",
+      "tags": "sales,enterprise"
+    }
+  ]
+}
+
